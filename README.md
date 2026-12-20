@@ -1,4 +1,4 @@
-# SQLite flight pricing assistant
+# AI flight assistant with SQLite fare lookup
 
 Parameterized SQL queries connect a Gradio chatbot to a persistent fare table through an OpenAI tool.
 
